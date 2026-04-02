@@ -1,0 +1,15 @@
+{
+  "name": "finance-backend",
+  "version": "1.0.0",
+  "description": "Finance Data Processing and Access Control Backend — zero external dependencies",
+  "main": "src/server.js",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "start": "node src/server.js",
+    "seed":  "node src/seed.js",
+    "dev":   "node --watch src/server.js",
+    "test":  "node tests/test.js"
+  },
+  "keywords": ["finance", "backend", "api", "access-control"],
+  "license": "MIT"
+}
